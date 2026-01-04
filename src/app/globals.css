@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Plain CSS helpers (outside Tailwind layers) */
+
+/* Base resets */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+html { scroll-behavior: smooth; }
+
+/* Component helpers */
+.btn-primary { background: linear-gradient(to right,#f97316,#dc2626); color:#fff; font-weight:600; padding:.75rem 1.5rem; border-radius:1rem; box-shadow:0 6px 20px -4px rgba(249,115,22,.4); transition:.3s; }
+.btn-primary:active { transform:scale(.95); }
+.btn-primary:hover { box-shadow:0 8px 26px -6px rgba(249,115,22,.55); }
+.btn-secondary { background:#fff; color:#ea580c; border:2px solid #ea580c; font-weight:600; padding:.75rem 1.5rem; border-radius:1rem; box-shadow:0 4px 14px -4px rgba(0,0,0,.15); transition:.3s; }
+.btn-secondary:hover { background:#fff7ed; }
+.btn-secondary:active { transform:scale(.95); }
+.card { background:#fff; border-radius:1.25rem; padding:1.5rem; border:1px solid #eee; box-shadow:0 6px 22px -8px rgba(0,0,0,.12); }
+.card-game { background:linear-gradient(135deg,#ffffff,#fff7ed); border-radius:1.25rem; padding:1rem; border:2px solid #fcd9bd; box-shadow:0 10px 30px -12px rgba(255,140,0,.35); transition:.3s; }
+.card-game:hover { box-shadow:0 14px 40px -10px rgba(255,140,0,.45); }
+
+/* Animations & utilities */
+.animate-fadeIn { animation: fadeIn 0.3s ease-out; }
+.animate-scaleIn { animation: scaleIn 0.3s ease-out; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.9);} to { opacity: 1; transform: scale(1);} }

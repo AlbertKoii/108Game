@@ -1,0 +1,7 @@
+{
+  "env": {
+    "NEXT_PUBLIC_APP_NAME": "破冰108招",
+    "NEXT_PUBLIC_MAX_PLAYERS": "10",
+    "NEXT_PUBLIC_CARD_COUNT": "108"
+  }
+}
